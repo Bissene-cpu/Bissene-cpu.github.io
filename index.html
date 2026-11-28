@@ -247,7 +247,7 @@ main.fade,.fnav.fade{transition:opacity .18s ease}main.fade.out,.fnav.fade.out{o
   <p class="eyebrow rv">04 ~ <span data-t="nProjects"></span></p>
   <h2 class="t rv" data-t="projH"></h2>
   <a class="projb rv vb" href="#velours" aria-label="Velours">
-   <div class="stage"><img src="images/mock-laptop.webp" alt="" width="1271" height="807"></div>
+   <div class="stage"><img src="mock-laptop.webp" alt="" width="1271" height="807"></div>
    <div class="pinfo">
     <p class="sub" data-t="vSub"></p>
     <h3>Velours</h3>
@@ -385,7 +385,7 @@ function render(l){
  $('feat').innerHTML=li(L.feat[l]);
  $('secl').innerHTML=L.sec[l].map(([h,t])=>`<li><b>${h}</b>${t[0].toUpperCase()+t.slice(1)}</li>`).join('');
  $('tech2').innerHTML=$('tech3').innerHTML=li(TECH);
- $('galb').innerHTML=MB.map(([f,w,h,c],i)=>`<figure class="${['wide','narrow',''][i]}"><div class="stage"><img src="images/${f}.webp" alt="${MC[l][i]}" width="${w}" height="${h}" loading="lazy"></div><figcaption>${MC[l][i]}</figcaption></figure>`).join('');
+ $('galb').innerHTML=MB.map(([f,w,h,c],i)=>`<figure class="${['wide','narrow',''][i]}"><div class="stage"><img src="${f}.webp" alt="${MC[l][i]}" width="${w}" height="${h}" loading="lazy"></div><figcaption>${MC[l][i]}</figcaption></figure>`).join('');
  $('skl').innerHTML=SK.map(([ic,n,it])=>`<div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[ic]}</svg><h3>${n[l]}</h3><ul class="chips">${li(it)}</ul></div>`).join('');
  $('lang').textContent=l=='en'?'FR':'EN';$('lang').setAttribute('aria-label',l=='en'?'Passer en français':'Switch to English');
  try{localStorage.setItem('bp-lang',l)}catch(e){}
